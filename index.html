@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dynamic Weather Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Weather Finder</h1>
+        <p>Get real-time weather data for any location.</p>
+        <div class="search-box">
+            <input type="text" id="cityInput">
+            <button id="fetchBtn">Get Weather</button>
+        </div>
+
+        <div id="weatherDisplay" class="weather-card hidden">
+            <h2 id="cityName">City Name</h2>
+            <div class="stats">
+                <div class="stat-item">
+                    <span class="label">Temperature</span>
+                    <span id="temp" class="value">--</span>
+                </div>
+                <div class="stat-item">
+                    <span class="label">Wind Speed</span>
+                    <span id="wind" class="value">--</span>
+                </div>
+            </div>
+        </div>
+
+        <p id="errorMsg" class="error hidden">City not found. Please try again.</p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
